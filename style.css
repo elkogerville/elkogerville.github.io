@@ -12,12 +12,37 @@ a:visited { color: #551a8b; }
 
 nav {
   text-align: center;
+  font-size: 1.25em;
+}
+
+nav a {
+  display: inline-block;      /* padding/margins apply properly */
+  padding: 0.2em 0.8em;
+  margin: 0.2em;
+  background: #c0c0c0;
+  border: 2px outset #fff;
+  text-decoration: none;
+}
+
+nav a:active {
+  border-style: inset;        /* pressed-button effect */
 }
 
 nav a[aria-current] {
-  font-weight: bold;
-  color: #000;
-  text-decoration: none;
+  border-style: inset;        /* current page looks pressed */
+}
+
+nav a, nav a:visited {
+  color: #0000ee;
+}
+
+nav.plain a {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: none;
+  text-decoration: underline;
 }
 
 h1 {
@@ -33,4 +58,31 @@ hr {
   float: left;
   margin: 0 1em 1em 0;
   border: 2px outset #fff;
+}
+
+.ascii {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  line-height: 1.1;
+  white-space: pre;
+  overflow-x: auto;
+  font-size: clamp(6px, 1.4vw, 10px);
+  width: fit-content;
+  max-width: 100%;
+  margin: 1em auto;
+}
+
+.center {
+  text-align: center;
+}
+
+pre {
+  background: #fff;
+  border: 2px inset #808080;
+  padding: 0.5em 1em;
+  overflow-x: auto;
+}
+
+.note {
+  border: 2px groove #808080;
+  padding: 0.5em 1em;
 }
