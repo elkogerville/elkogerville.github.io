@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page title</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="projects.html">Projects</a>
+  <a href="visualastro.html" aria-current="page">VisualAstro</a>
+  <a href="cv.html">CV</a>
+  <a href="https://github.com/elkogerville">Github</a>
+  <a href="contact.html">Contact</a>
+</nav>
+<pre class="ascii" role="img" aria-label="viscalaster">
+            /$$                            /$$                    /$$
+           |__/                           | $$                   | $$
+ /$$    /$$ /$$  /$$$$$$ /$$  /$$  /$$$$$ | $$  /$$$$$   /$$$$$ /$$$$$$   /$$$$$   /$$$$$$
+|  $$  /$$/| $$ /$$____/| $$ | $$ |____ $$| $$ |____ $$ /$$___/|_  $$_/  /$$__ $$ /$$__  $$
+ \  $$/$$/ | $$|  $$$$$ | $$ | $$  /$$$$$$| $$  /$$$$$$|  $$$$$  | $$   | $$ \__/| $$  \ $$
+  \  $$$/  | $$ \___  $$| $$ | $$ /$$__ $$| $$ /$$__ $$ \___  $$ | $$ /$| $$     | $$  | $$
+   \  $/   | $$ /$$$$$$/|  $$$$$/|  $$$$$$| $$|  $$$$$$ /$$$$$$/ |  $$$$| $$     |  $$$$$$/
+    \_/    |__/|______/  \_____/  \______/|__/ \______/|______/   \___/ |__/      \______/
+</pre>
+<nav class="plain">
+    ✰
+  <a href="https://visualastro.readthedocs.io/en/latest/">Documentation</a> ✰
+  <a href="https://github.com/elkogerville/VisualAstro">GitHub</a> ✰
+  <a href="https://visualastro.github.io/">VisualAstro Website</a> ✰
+</nav>
+
+<hr>
+
+<h1>VisualAstro</h1>
+
+<p>
+  VisualAstro is a Python plotting library for astronomical data. VisualAstro
+  aims to make publication ready plots with ease, all without a Latex installation!
+</p>
+
+<h2>Features</h2>
+<ul>
+  <li>Full Astropy unit support, including automatic unit labeling</li>
+  <li>Colorblind-safe color palettes</li>
+  <li>Custom matplotlib stylesheets for publication-ready plots</li>
+  <li>Many new mathtext fonts</li>
+</ul>
+
+<h2>Installation</h2>
+<pre><code>pip install visualastro</code></pre>
+
+VisualAstro is built ontop of Astropy, Matplotlib, Numpy, and Scipy.
+For detailed installation instructions, including optional dependencies, see the
+<a href="https://visualastro.readthedocs.io/en/latest/user_guide/installation.html">installation guide</a>.
+
+<h2>Gallery</h2>
+<p class="center">
+  <img src="assets/SN1987A.png" width="320" alt="SN 1987A">
+  <img src="assets/m16inferno.PNG" width="295" alt="M16 eagle nebula">
+</p>
+<p class="center">
+  <img src="assets/MIRI_spectrum_bkg_subtracted.png" width="600" alt="SN 1987A spectrum">
+</p>
+
+<h3>Automatic Spectra Line Labeling</h3>
+<p class="center">
+  <img src="assets/plot_spectral_markers_basic.svg" width="600" alt="Auto spectra markers basic"
+</p>
+<p class="center">
+    <img src="assets/plot_spectral_elbow_markers_color.svg" width="600" alt="Auto spectra markers with color">
+</p>
+
+<h3>Custom Colors</h3>
+<p class="center">
+    <img src="assets/plot_colors_visualastro.svg" width="600" alt="VisualAstro color table">
+</p>
+
+<h3>Custom Math Fonts</h3>
+<p class="center">
+  <img src="assets/cm_fontstyle.png" width="300" alt="Computer Modern math font">
+  <img src="assets/hershey_fontstyle.png" width="307" alt="Hershey math font">
+</p>
+
+<h3>Plotting Utilities</h3>
+<p class="center">
+    <img src="assets/plot_set_limits_recompute.svg" width="600" alt="Set limits algorithm example">
+</p>
+
+</body>
+</html>
