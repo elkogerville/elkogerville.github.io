@@ -19,8 +19,8 @@ nav a {
   display: inline-block;      /* padding/margins apply properly */
   padding: 0.2em 0.8em;
   margin: 0.2em;
-  background: #c0c0c0;
-  border: 2px outset #fff;
+  background: #aebab5;
+  border: 2px outset #43b3ae;
   text-decoration: none;
 }
 
@@ -33,7 +33,7 @@ nav a[aria-current] {
 }
 
 nav a, nav a:visited {
-  color: #0000ee;
+  color: #444444;
 }
 
 nav.plain a {
@@ -43,6 +43,10 @@ nav.plain a {
   background: none;
   border: none;
   text-decoration: underline;
+}
+
+nav.plain a, nav.plain a:visited {
+  color: #0000ee;
 }
 
 h1 {
