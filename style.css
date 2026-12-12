@@ -1,10 +1,14 @@
 body {
-  max-width: 700px;
+  max-width: 800px;
   margin: 1em auto;
   padding: 0 1em;
   background: #c0c0c0;
   color: #000;
   font-family: "Times New Roman", Times, serif;
+}
+
+body.va {
+    background: #fff;
 }
 
 a { color: #0000ee; }
@@ -49,6 +53,17 @@ nav.plain a, nav.plain a:visited {
   color: #0000ee;
 }
 
+nav.sub {
+  text-align: left;
+  font-size: 0.725em;
+  background: #fff;
+}
+
+nav.sub a,
+nav.sub a:visited {
+  color: #444444;
+}
+
 h1 {
   font-size: 2em;
 }
@@ -89,4 +104,19 @@ pre {
 .note {
   border: 2px groove #808080;
   padding: 0.5em 1em;
+}
+
+.figure-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+.figure-text {
+  flex: 1;
+}
+.figure-row img {
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+  padding-top: 2rem;
 }
