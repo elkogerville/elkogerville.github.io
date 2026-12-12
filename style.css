@@ -1,5 +1,5 @@
 body {
-  max-width: 800px;
+  max-width: 900px;
   margin: 1em auto;
   padding: 0 1em;
   background: #c0c0c0;
@@ -109,6 +109,7 @@ pre {
 .figure-row {
   display: flex;
   align-items: flex-start;
+  flex-direction: row-reverse;
   gap: 1.5rem;
 }
 .figure-text {
@@ -119,4 +120,9 @@ pre {
   height: auto;
   flex-shrink: 0;
   padding-top: 2rem;
+}
+
+.figure-text p {
+  text-align: justify;
+  hyphens: auto;
 }
