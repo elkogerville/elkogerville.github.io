@@ -4,7 +4,7 @@ body {
   padding: 0 1em;
   background: #c0c0c0;
   color: #000;
-  font-family: "Times New Roman", Times, serif;
+  font-family: "Computer Modern Serif", "CMU Serif", "Latin Modern Roman", "Times New Roman", Times, serif;
 }
 
 body.va {
@@ -12,7 +12,7 @@ body.va {
 }
 
 a { color: #0000ee; }
-a:visited { color: #551a8b; }
+a:visited { color: #0000ee; } /*#551a8b*/
 
 nav {
   text-align: center;
