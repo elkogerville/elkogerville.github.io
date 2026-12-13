@@ -126,3 +126,21 @@ pre {
   text-align: justify;
   hyphens: auto;
 }
+
+.entry .row { display: flex; justify-content: space-between; align-items: baseline; }
+.entry h3 { margin: 0; }
+
+.entry ul { margin: 0.25rem 0 1rem; padding-left: 1.25rem; }
+.entry li { margin-bottom: 0.25rem; }
+
+.skills { display: grid; grid-template-columns: max-content 1fr; gap: 0.35rem 1.5rem; margin: 0; }
+.skills dt { font-weight: bold; }
+.skills dd { margin: 0; }
+
+@media (max-width: 600px) {
+  .skills { grid-template-columns: 1fr; gap: 0; }
+  .skills dd { margin-bottom: 0.5rem; }
+}
+
+.publications { list-style: none; padding: 0; margin: 0; }
+.publications li { margin-bottom: 0.5rem; }
