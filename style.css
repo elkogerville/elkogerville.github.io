@@ -111,7 +111,10 @@ pre {
   align-items: flex-start;
   flex-direction: row-reverse;
   gap: 1.5rem;
+  margin-bottom: 3rem;
 }
+.figure-row:last-child { margin-bottom: 0; }
+
 .figure-text {
   flex: 1;
 }
@@ -144,3 +147,6 @@ pre {
 
 .publications { list-style: none; padding: 0; margin: 0; }
 .publications li { margin-bottom: 0.5rem; }
+
+
+section { margin-bottom: 2.0rem; }
