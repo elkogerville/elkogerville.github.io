@@ -70,7 +70,7 @@ h1 {
 
 hr {
   border: 0;
-  border-top: 2px groove #808080;
+  border-top: 2px groove #43b3ae; /* #587ead */
 }
 
 .icon {
