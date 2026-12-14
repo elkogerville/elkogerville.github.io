@@ -64,6 +64,11 @@ nav.sub a:visited {
   color: #444444;
 }
 
+nav.sub .lead {
+  font-size: 1.2em;       /* relative to nav.sub */
+  vertical-align: middle;
+}
+
 nav.subb {
     font-size: 0.925em;
     background: #c0c0c0;
