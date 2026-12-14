@@ -94,11 +94,20 @@ hr {
   text-align: center;
 }
 
+.left {
+  text-align: left;
+}
+
 pre {
   background: #fff;
   border: 2px inset #808080;
   padding: 0.5em 1em;
   overflow-x: auto;
+}
+
+pre.va_logo {
+    background: #fff;
+    border: 0px;
 }
 
 .note {
