@@ -64,6 +64,10 @@ nav.sub a:visited {
   color: #444444;
 }
 
+nav.subb {
+    background: #c0c0c0;
+}
+
 h1 {
   font-size: 2em;
 }
